@@ -1,0 +1,19 @@
+.navbarContainer{
+    background-color: rgb(34, 88, 148);
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+    border-radius: 0 0 5px 5px;
+}
+.navBtns{
+    display: flex;
+    width: 70%;
+    justify-content: space-around;
+}
+.navBtns a {
+  color: white;
+  font-size: 1.5em;
+  padding: 5px;
+  text-decoration: none;
+}
+

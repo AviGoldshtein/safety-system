@@ -1,0 +1,20 @@
+.footerContainerשששש{
+    background-color: rgb(13, 40, 71);
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    z-index: 1000;
+}
+
+
+
+
+.footerContainer {
+  background-color: rgb(13, 40, 71);
+  text-align: center;
+  padding: 15px;
+}
